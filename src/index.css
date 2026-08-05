@@ -1,0 +1,191 @@
+@import "tailwindcss";
+
+:root {
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  color: #24211d;
+  background: #f8f5ef;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background-color: #f8f5ef;
+  color: #24211d;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+.font-display {
+  font-family: Georgia, "Times New Roman", serif;
+  font-weight: 400;
+}
+
+::selection {
+  background: #d9c39d;
+  color: #201d19;
+}
+
+/* VERALAQ Premium Light — site-wide design system */
+:root {
+  --v-bg: #f8f5ef;
+  --v-bg-soft: #f2ede5;
+  --v-surface: #ffffff;
+  --v-ink: #24211d;
+  --v-muted: #6d655b;
+  --v-line: #d8d0c4;
+  --v-accent: #9a794c;
+  --v-accent-soft: #e9ddc9;
+}
+
+.page-shell {
+  min-height: 100vh;
+  background: var(--v-bg);
+  color: var(--v-ink);
+}
+
+.page-wrap {
+  width: min(1280px, calc(100% - 2rem));
+  margin: 0 auto;
+}
+
+.page-hero {
+  border-bottom: 1px solid var(--v-line);
+  background: linear-gradient(135deg, #fbf9f5 0%, #f3eee6 100%);
+  padding: 72px 0 64px;
+}
+
+.page-kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--v-accent);
+  font-size: 10px;
+  line-height: 1;
+  font-weight: 800;
+  letter-spacing: .22em;
+  text-transform: uppercase;
+}
+
+.page-kicker::before {
+  content: "";
+  width: 42px;
+  height: 1px;
+  background: #b69567;
+}
+
+.page-title {
+  margin-top: 16px;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(2.5rem, 5vw, 4.7rem);
+  line-height: .98;
+  letter-spacing: -.045em;
+  font-weight: 400;
+  color: #29251f;
+}
+
+.page-lead {
+  margin-top: 20px;
+  max-width: 720px;
+  color: var(--v-muted);
+  font-size: 14px;
+  line-height: 1.85;
+}
+
+.section-block {
+  padding: 72px 0;
+}
+
+.section-block + .section-block {
+  border-top: 1px solid var(--v-line);
+}
+
+.section-kicker {
+  color: var(--v-accent);
+  font-size: 10px;
+  line-height: 1;
+  font-weight: 800;
+  letter-spacing: .2em;
+  text-transform: uppercase;
+}
+
+.section-title {
+  margin-top: 12px;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(2rem, 3.4vw, 3.6rem);
+  line-height: 1.03;
+  letter-spacing: -.035em;
+  font-weight: 400;
+  color: #2b2722;
+}
+
+.surface-card {
+  border: 1px solid var(--v-line);
+  background: rgba(255,255,255,.94);
+}
+
+.surface-soft {
+  border: 1px solid var(--v-line);
+  background: var(--v-bg-soft);
+}
+
+.premium-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  background: #26221e;
+  color: white;
+  padding: 14px 20px;
+  font-size: 10px;
+  line-height: 1;
+  font-weight: 800;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+  transition: .2s ease;
+}
+
+.premium-button:hover { background: #3a342e; }
+
+.premium-button-outline {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  border: 1px solid #bfb4a5;
+  background: rgba(255,255,255,.65);
+  color: #2b2722;
+  padding: 14px 20px;
+  font-size: 10px;
+  line-height: 1;
+  font-weight: 800;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+  transition: .2s ease;
+}
+
+.premium-button-outline:hover { background: white; }
+
+.premium-input {
+  width: 100%;
+  border: 1px solid var(--v-line);
+  background: #fbf9f5;
+  padding: 12px 14px;
+  color: var(--v-ink);
+  font-size: 12px;
+  outline: none;
+  transition: .2s ease;
+}
+
+.premium-input:focus {
+  border-color: #9d8b74;
+  background: white;
+}
+
+@media (min-width: 640px) {
+  .page-wrap { width: min(1280px, calc(100% - 3rem)); }
+}

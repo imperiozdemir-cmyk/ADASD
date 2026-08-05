@@ -1,0 +1,13 @@
+VERALAQ TOPLU FIX
+
+- Camlı Modeller filtresi tamamen kaldırıldı.
+- ALAÇATI CAM eklenmedi.
+- Ana sayfada VERALAQ Premium Lake marka satırı büyütüldü.
+- Agora hero üzerindeki Yüzey / Işık / Form metni kaldırıldı.
+- Ana sayfa model vitrinine 12 modelin tamamı eklendi.
+- Hakkımızda alanındaki yan görseller kaldırıldı.
+- Kapak Modelleri filtreleri: Hepsi, Düz, Country, Premium.
+- Düz: DÜZ.
+- Country: TERMESSOS, KEMER, PHASELİS, YESEMEK, ADRASAN, SİLYON, U KULP, DAMLATAŞ.
+- Premium: DEMRE, TARAMA, AGORA.
+- Video tarayıcı uyumlu H.264 Main / AAC MP4 olarak yeniden kodlandı ve projeye eklendi.

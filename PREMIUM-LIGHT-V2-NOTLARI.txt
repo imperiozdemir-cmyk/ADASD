@@ -1,0 +1,14 @@
+VERALAQ PREMIUM LIGHT V2
+
+- Ana sayfa tamamen yeniden tasarlandı.
+- Genel arka plan koyu değil; sıcak kırık beyaz / taş / açık bej paleti kullanıldı.
+- Koyu tonlar yalnızca buton, logo ve küçük vurgu alanlarında kullanıldı.
+- Arkopa'daki büyük görsel, ferah boşluk, güçlü tipografi ve ürün odaklı sunum yaklaşımı referans alındı; tasarım VERALAQ kimliği için özgünleştirildi.
+- Ana hero alanında kullanıcının gönderdiği AGORA uygulama fotoğrafı kullanıldı.
+- Kapak Modelleri alanı interaktif hale getirildi: Damlataş, Silyon, Kemer, Agora, Termessos ve Yesemek aynı vitrinde değiştirilebilir.
+- Hakkımızda alanı görsel odaklı iki kolonlu bir yapıya dönüştürüldü.
+- Darbe ve kimyasal dayanım bölümleri sade ve premium kart tasarımına geçirildi.
+- 6 özellik PDF'den gelen ikonlarla numarasız gösteriliyor.
+- Renk koleksiyonu daha büyük renk swatch'ları ve belirgin ekran/gerçek yüzey uyarısı ile yeniden tasarlandı.
+- Üretim gücü ve katalog CTA bölümleri daha kurumsal hale getirildi.
+- Navbar genel açık tasarımla uyumlu hale getirildi.

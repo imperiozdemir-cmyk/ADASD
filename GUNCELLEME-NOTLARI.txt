@@ -1,0 +1,53 @@
+VERALAQ SITE - TOPLU GUNCELLEME
+
+Bu paket, kullanicinin onayladigi Silyon duzeltmesi bulunan surum uzerinden hazirlandi.
+
+ANA SAYFA
+- "Bir Hedef Kapak Markasidir" kaldirildi.
+- "TURKIYE'DE ILK" buyutuldu ve hero alaninda ana vurgu yapildi.
+- Hero gorsel alani daha dikkat cekici coklu model kompozisyonuna donusturuldu.
+- "Oncelikli Performans Testi" ibareleri kaldirildi.
+- 6 ozellikte numaralar kaldirildi; kullanicinin PDF'inde verdigi ikonlar eklendi.
+- Ozellik basliklari buyutuldu.
+- "Tek Parca CNC Isleme" ifadesi kaldirildi.
+- Renk basligi "VERALAQ Premium Lake Renk Koleksiyonu" yapildi.
+- Hakkimizda bolumu eklendi.
+
+KAPAK MODELLERI
+- Ust baslik sadeleştirildi: "Kapak Modelleri".
+- Kategoriler: Country Modeller, Duz Modeller, Premium Modeller, Camli Modeller.
+- Kartlarda MODEL ibaresi eklendi.
+- Aciklama ve gereksiz teknik ozetler kaldirildi.
+- Model Detayi ve Renk Degistir aksiyonu korundu.
+
+MODEL DETAY
+- Renk Secimi ve aktif renk adi buyutuldu.
+- Model Cesitleri & Varyasyonlar ve Teknik Olculer korundu.
+- WhatsApp ile Teklif Al ve Katalog Indir aksiyonlari kaldirildi.
+- Premium Lake ifadesi kullanildi.
+
+RENK KOLEKSIYONU
+- "Turkiye'de Ilk" ibaresi bu sayfadan kaldirildi.
+- Baslik "VERALAQ Premium Lake Renk Koleksiyonu" yapildi.
+- Renk uyarisi daha buyuk, koyu ve belirgin hale getirildi.
+- Canli Renk & Model Simulatoru ibaresi ve aciklama cumlesi kaldirildi.
+- Renk isimleri buyutuldu.
+- "VERALAQ Mat Yuzey Lake" yerine "VERALAQ Premium Lake" kullanildi.
+- "Dokusunu Gor" yerine "Sec" yazildi.
+
+OZELLIKLER
+- "TURKIYE'DE ILK" sayfanin ana vurgusu yapildi.
+- Baslik "VERALAQ Premium Lake Ustun Yuzey Teknolojisi" yapildi.
+- Oncelikli Performans Alanlari kaldirildi.
+- 6 ozellik, kullanicinin verdigi ikonlarla ve numarasiz gosterildi.
+- "Uretim Teknolojimizi Kesfedin" bolumu kaldirildi.
+
+GENEL / HEADER / FOOTER
+- Ust seritten marka ibaresi ve adres kaldirildi; telefon ve katalog korundu.
+- Ana menude katalog butonu kucultuldu, navigasyon araliklari duzenlendi.
+- Hakkimizda menusu eklendi.
+- Footer'da feature numaralari yerine kullanicinin ikonlari kullanildi.
+- "Uretim Tesisi" basligi "Fabrika Adresi" olarak degistirildi.
+- Antalya Showroom ve Isparta Showroom adresleri eklendi.
+- Iletisim & Danisma alanindaki toptan kapak uretimi cumlesi kaldirildi.
+- "Tek Parca CNC Isleme" ifadesi site genelinden kaldirildi.

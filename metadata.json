@@ -1,0 +1,6 @@
+{
+  "name": "VERALAQ Premium Lake - Ürün Kataloğu",
+  "description": "VERALAQ Premium Lake mobilya ve mutfak kapakları profesyonel interaktif ürün kataloğu ve renk konfigüratörü",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

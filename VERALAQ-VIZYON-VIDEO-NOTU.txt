@@ -1,0 +1,17 @@
+VERALAQ VİZYON - FABRİKA TANITIM FİLMİ
+
+Bu paket video dahil hazırdır.
+
+Eklenen dosyalar:
+- public/videos/veralaq-fabrika-tanitim.mp4
+- public/videos/veralaq-fabrika-poster.jpg
+
+Yapılan değişiklikler:
+- Menüde "Galeri" yerine "VERALAQ Vizyon"
+- Yeni adres: /vizyon
+- Eski /galeri adresi de geriye dönük çalışmaya devam eder
+- VERALAQ Vizyon sayfasında tek büyük fabrika tanıtım filmi
+- Video autoplay yapmaz; kullanıcı oynatır
+- Mobilde ve masaüstünde responsive
+- 4.000 m² tesis, 5 eksenli boya robotu, 12.000 m²/ay lake kapasitesi vurguları
+- Video GitHub'a ayrıca yüklenmek zorunda değildir; ZIP'in içindedir
